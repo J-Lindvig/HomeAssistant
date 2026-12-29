@@ -74,7 +74,6 @@ blueprint:
         action: {}
   source_url: https://community.home-assistant.io/t/deconz-ikea-five-button-remote-for-lights/255403
 mode: restart
-max_exceeded: silent
 variables:
   force_brightness: !input 'force_brightness'
 trigger:

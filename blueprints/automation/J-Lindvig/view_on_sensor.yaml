@@ -36,7 +36,6 @@ blueprint:
           unit_of_measurement: seconds
 
 mode: restart
-max_exceeded: silent
 variables:
   device: !input device
   sensor_path: !input sensor_path
