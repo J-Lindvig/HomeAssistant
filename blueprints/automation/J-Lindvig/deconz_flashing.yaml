@@ -20,7 +20,7 @@ blueprint:
         target:
           entity:
             domain: light
-    
+
     timer:
       name: Timer
       description: Duration of the timer
@@ -39,7 +39,7 @@ blueprint:
           mode: slider
           step: 5.0
           unit_of_measurement: "seconds"
-  
+
     flash_delay:
       name: Flash delay
       description: How long delay between the flashes
@@ -53,12 +53,11 @@ blueprint:
           unit_of_measurement: "milliseconds"
 
 mode: restart
-max_exceeded: silent
 variables:
   flash_time: !input flash_time
   flash_delay: !input flash_delay
   timer: !input timer
-  
+
 trigger:
 - platform: event
   event_type: deconz_event

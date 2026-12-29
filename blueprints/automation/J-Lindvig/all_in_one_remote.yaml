@@ -140,7 +140,6 @@ blueprint:
         action: {}
 
 mode: restart
-max_exceeded: silent
 variables:
   lights: !input lights
   counter: !input counter
